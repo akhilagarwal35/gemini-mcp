@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gemini": {
+      "command": "npx",
+      "args": ["-y", "@rlabs-inc/gemini-mcp"],
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY:-provided-by-network-secret}",
+        "GEMINI_IMAGE_MODEL": "gemini-2.5-flash-image"
+      }
+    }
+  }
+}
